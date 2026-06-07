@@ -36,7 +36,8 @@
   "activationEvents": [
     "workspaceContains:**/*.csproj",
     "workspaceContains:**/*.fsproj",
-    "workspaceContains:**/*.sln"
+    "workspaceContains:**/*.sln",
+    "workspaceContains:**/*.slnx"
   ],
   "main": "./dist/extension.js",
   "contributes": {

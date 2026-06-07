@@ -57,7 +57,7 @@
 ## Requirements
 
 - Visual Studio Code **1.87** or later
-- A workspace containing `.csproj`, `.fsproj`, or `.sln` files
+- A workspace containing `.csproj`, `.fsproj`, `.sln` or `.slnx` files
 - **.NET SDK** installed and on `PATH` (for install / update / restore operations)
 
 ---
@@ -91,7 +91,7 @@ Or via the Extensions panel: click **···** → **Install from VSIX…**
 
 ## Getting Started
 
-1. Open a folder or workspace that contains `.csproj` / `.fsproj` / `.sln` files — the extension activates automatically.
+1. Open a folder or workspace that contains `.csproj` / `.fsproj` / `.sln` / `.slnx` files — the extension activates automatically.
 2. Open the **NuGet** panel at the bottom of VS Code (next to Terminal, Problems, etc.).
 3. Your projects appear in the **project tree** on the left. All are selected by default.
 4. Use the **BROWSE** tab to search for and install packages.
@@ -386,7 +386,7 @@ src/
 ├── host/              # Extension host (Node.js context)
 │   ├── extension.ts   # Activation, command registration, WebviewViewProvider
 │   ├── host-api.ts    # HostAPI implementation
-│   └── nuget/         # NuGet API client (axios), .csproj / .sln parsing
+│   └── nuget/         # NuGet API client (axios), .csproj / .sln / .slnx parsing
 └── web/               # Webview UI (browser context)
     ├── main.ts         # Root element, routing
     ├── components/     # LitElement components (packages-view, updates-view, …)
